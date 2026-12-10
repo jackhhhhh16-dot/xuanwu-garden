@@ -1,0 +1,39 @@
+{
+  "name": "团团",
+  "file": "tuantuan-cat-atlas.png",
+  "generated_with": "built-in imagegen",
+  "size": [
+    1254,
+    1254
+  ],
+  "format": "RGBA PNG",
+  "grid": [
+    2,
+    2
+  ],
+  "poses": {
+    "idle": [
+      0,
+      0
+    ],
+    "happy": [
+      1,
+      0
+    ],
+    "sleep": [
+      0,
+      1
+    ],
+    "content": [
+      1,
+      1
+    ]
+  },
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "source": "C:\\Users\\Heyc6\\.codex\\generated_images\\01a25465-a1d4-7ab2-bc97-fdce3b9be857\\exec-1815e4b4-43c6-42a1-9887-7fb42619aed8.png",
+  "inspection": "MCP vision returned429; alpha/file metadata verified, no claim of subjective image review",
+  "prompt": "Original healing cream-white and soft apricot kitten Tuantuan with sage leaf collar; hand-painted 2.5D gouache storybook, soft plush fur, warm brown eyes, pink nose. Exact2x2 transparent sprite atlas: calm seated, happy waving, curled sleeping, affectionate eyes-closed. Same character and scale, full body in each cell, transparent margins, no backgrounds/text/logos/robot armor."
+}
